@@ -11,7 +11,7 @@ For these Java projects, we'll use an online IDE so you can test the programs di
 
 ### 🧩 WordGuesser
 
-[▶️ Test WordGuesser Online](https://onecompiler.com/java#draft-5ask)
+[▶️ Test WordGuesser Online](https://onecompiler.com/java/4528eczvg)
 
 ### 🔥 HobbyRecommender
 
