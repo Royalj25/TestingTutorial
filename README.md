@@ -10,25 +10,27 @@ For these Java projects, we'll use an online IDE so you can test the programs di
 ## 🚦 Let's Get Started
 Click on the program of your choice to test the code. The website is called *OneCompiler* and should automatically display the source code for the program you chose. Once you are there, click the red **RUN** button to run the code.
 
+The repository for each program is also linked if you would like to see the description and a sample of the program function.
+
 👋😁 Happy testing! 
 ---
 ### 🧩 WordGuesser
 
 [▶️ Test WordGuesser Online](https://onecompiler.com/java/4528eczvg)
 
-[WordGuesser Repository](https://github.com/Royalj25/WordGuesser)
+Want to see the project description? --> [WordGuesser Repository](https://github.com/Royalj25/WordGuesser)
 
 
 ### 🔥 HobbyRecommender
 
-[▶️ Test HobbyRecommender Online](LINK
+[▶️ Test HobbyRecommender Online](https://onecompiler.com/java/4528fbrrv)
 
-[HobbyRecommender Repository](https://github.com/Royalj25/WordGuesser)
+Want to see the project description? --> [HobbyRecommender Repository](https://github.com/Royalj25/WordGuesser)
 
 
 ### 💻 CreateNewUser
 
-[▶️ Test CreateNewUser Online](LINK)
+[▶️ Test CreateNewUser Online](https://onecompiler.com/java/4528f8mmy)
 
-[CreateNewUser Repository](https://github.com/Royalj25/WordGuesser)
+Want to see the project description? --> [CreateNewUser Repository](https://github.com/Royalj25/WordGuesser)
 
