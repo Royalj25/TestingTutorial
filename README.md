@@ -6,7 +6,7 @@ This repository provides instructions for running each project on an online Java
 For these Java projects, we'll use an online IDE website called *OneCompiler* so you can test the programs directly in your browser without installing Java or any additional software. 
 
 ## 🚦 Let's Get Started
-Click on the program of your choice below to test the code. The website should automatically display the source code for the program you chose. Once you are there, click the red **RUN** button to run the code.
+Click on the program of your choice below to test the code. The website should automatically display the source code for the program you chose on the left-hand side. One the right-hand side, you should see the starting prompt(s) in the Console tab. Once you are there, click the red **RUN** button to run the code.
 
 The repository for each program is also linked if you would like to see the project description and a sample of the program in action.
 
