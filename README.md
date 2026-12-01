@@ -12,6 +12,12 @@ Click on the program of your choice below to test the code. The website should a
 
 The repository for each program is also linked if you would like to see the project description and a sample of the program in action.
 
+---
+## Note 📝:
+When testing, be sure to read the project description to make sure your input will be valid. Typing the wrong input can result in a program failure or unexpected output. 
+In this case, just rerun the program and try again, unless you are reprompted.
+---
+
 👋😁 Happy testing! 
 ---
 ### 🧩 WordGuesser
