@@ -12,7 +12,7 @@ The repository for each program is also linked if you would like to see the proj
 
 ## Note 📝:
 When testing, be sure to read the project description to make sure your input will be valid. Typing the wrong input can result in a program failure or unexpected output. 
-In this case, just rerun the program and try again, unless you are reprompted.
+In this case, just rerun the program and try again unless you are re-prompted.
 
 
 👋😁 Happy testing! 
