@@ -1,22 +1,19 @@
 # 💪 Testing My Projects
----
+
 ### Overview 
 This repository provides instructions for running each project on an online Java IDE (Integrated Development Environment), a tool that provides features for writing, running, and debugging code in one place.
 
 For these Java projects, we'll use an online IDE website called *OneCompiler* so you can test the programs directly in your browser without installing Java or any additional software. 
-
----
 
 ## 🚦 Let's Get Started
 Click on the program of your choice below to test the code. The website should automatically display the source code for the program you chose. Once you are there, click the red **RUN** button to run the code.
 
 The repository for each program is also linked if you would like to see the project description and a sample of the program in action.
 
----
 ## Note 📝:
 When testing, be sure to read the project description to make sure your input will be valid. Typing the wrong input can result in a program failure or unexpected output. 
 In this case, just rerun the program and try again, unless you are reprompted.
----
+
 
 👋😁 Happy testing! 
 ---
